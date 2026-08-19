@@ -22,15 +22,19 @@
 
 ## 1. آمار توصیفی سیگنال
 
-برای signal \(x_t\):
+برای signal $x_t$:
 
-\[
+
+$$
 \bar{x}=\frac{1}{T}\sum_{t=1}^{T}x_t
-\]
+$$
 
-\[
+
+
+$$
 s^2=\frac{1}{T-1}\sum_{t=1}^{T}(x_t-\bar{x})^2
-\]
+$$
+
 
 ### مفاهیم
 - mean / median
@@ -59,11 +63,13 @@ s^2=\frac{1}{T-1}\sum_{t=1}^{T}(x_t-\bar{x})^2
 
 ## 3. Covariance و Correlation
 
-برای دو signal \(X,Y\):
+برای دو signal $X,Y$:
 
-\[
+
+$$
 r=\frac{Cov(X,Y)}{s_Xs_Y}
-\]
+$$
+
 
 ### نکات تفسیر
 - correlation شدت association خطی را خلاصه می‌کند.
@@ -108,9 +114,11 @@ r=\frac{Cov(X,Y)}{s_Xs_Y}
 
 ## 6. Regression برای ارتباط signal و behavior
 
-\[
+
+$$
 y=\beta_0+\beta_1x_1+\cdots+\beta_px_p+\varepsilon
-\]
+$$
+
 
 ### کاربرد مفهومی
 - پیش‌بینی behavior از neural featureها
@@ -124,17 +132,21 @@ y=\beta_0+\beta_1x_1+\cdots+\beta_px_p+\varepsilon
 
 ## 7. زمان گسسته و Sampling Rate
 
-اگر signal با نرخ \(f_s\) نمونه‌برداری شود، فاصله‌ی زمانی نمونه‌ها:
+اگر signal با نرخ $f_s$ نمونه‌برداری شود، فاصله‌ی زمانی نمونه‌ها:
 
-\[
+
+$$
 \Delta t=\frac{1}{f_s}
-\]
+$$
+
 
 Nyquist frequency:
 
-\[
+
+$$
 f_N=\frac{f_s}{2}
-\]
+$$
+
 
 ### مثال
 اگر EEG با 500 Hz ثبت شود، Nyquist frequency برابر 250 Hz است.
@@ -146,13 +158,15 @@ f_N=\frac{f_s}{2}
 
 ## 8. موج سینوسی: دامنه، فرکانس و فاز
 
-\[
-x(t)=A\sin(2\pi ft+\phi)
-\]
 
-- \(A\): amplitude
-- \(f\): frequency
-- \(\phi\): phase
+$$
+x(t)=A\sin(2\pi ft+\phi)
+$$
+
+
+- $A$: amplitude
+- $f$: frequency
+- $\phi$: phase
 
 فهم این رابطه برای ورود به oscillationهای EEG ضروری است.
 
@@ -204,11 +218,13 @@ x(t)=A\sin(2\pi ft+\phi)
 
 برای time series، observationها لزوماً مستقل نیستند.
 
-Autocorrelation at lag \(k\):
+Autocorrelation at lag $k$:
 
-\[
+
+$$
 Corr(x_t,x_{t-k})
-\]
+$$
+
 
 این مفهوم پلی بین statistics کلاسیک و temporal structure سیگنال است.
 
